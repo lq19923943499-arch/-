@@ -1,4 +1,4 @@
-# 重组 视觉跟随实验_精简包.zip （Windows PowerShell）
+﻿# 重组 视觉跟随实验_精简包.zip （Windows PowerShell）
 # 用法： powershell -NoProfile -File .\restore.ps1
 $ErrorActionPreference = "Stop"
 Set-Location -LiteralPath $PSScriptRoot
